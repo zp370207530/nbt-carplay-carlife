@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Same connector and layout as the vehicle-installed NbtLiveImage manifest. v2.5 (user 2026-12-27: the entry sat in
+     Multimedia without an icon, whatever the installer chose): the XML, texts and images live next to this file in
+     Plugins/NbtAndroidAuto and are referenced as {pluginDir}/…, exactly as the working CN package does. Pointing these
+     three at /fs/ram3/nbt-aa-slot/… before made iDrive ignore them and keep the old registration. -->
+<plugin>
+  <name>NbtAndroidAuto</name>
+  <type>App</type>
+  <file>{pluginDir}/libNbtAndroidAuto.so</file>
+  <config>
+    <autoStart>yes</autoStart>
+    <dependencies>
+      <pluginAppConnector>
+        <type>Etch</type>
+        <id>211</id>
+        <asyncCallbacks>yes</asyncCallbacks>
+      </pluginAppConnector>
+    </dependencies>
+    <parameters>
+      <DescFile>{pluginDir}/NbtAndroidAuto.xml</DescFile>
+      <TextDBFile>{pluginDir}/NbtAndroidAuto_ALL_Texts.zip</TextDBFile>
+      <ImageDBFile>{pluginDir}/NbtAndroidAuto_ALL_Images.zip</ImageDBFile>
+    </parameters>
+  </config>
+</plugin>
