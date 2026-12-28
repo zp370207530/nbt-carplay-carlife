@@ -11,6 +11,19 @@
 > **非官方项目**，与 BMW AG 无关。许可证为 PolyForm Noncommercial 1.0.0 + GPL-3.0，
 > **仅限非商业用途**，禁止售卖安装包或收费代刷。刷机风险自负。
 
+## 下载
+
+直接到 [Releases](https://github.com/zp370207530/nbt-carplay-carlife/releases) 取 v3.0：
+
+| 文件 | 说明 |
+| --- | --- |
+| `lutu-nbt-carplay-carlife-installer-v3.0.exe` | 单文件安装器，免安装，双击即用（原文件名「旅途NBT Carplay Carlife安装器 v3.0.exe」） |
+| `lutu-nbt-carplay-carlife-installer-v3.0.zip` | 安装器压缩包（原文件名「旅途NBT-Carplay-Carlife安装器-v3.0.zip」） |
+| `lutu-installer-notes-v3.0.txt` | 本版更新说明（原文件名「旅途安装器-更新说明 v3.0.txt」） |
+| `SHA256SUMS.txt` | 校验值 |
+
+> GitHub 会去掉资产名里的非 ASCII 字符，所以发布件用英文名；文件内容与本地中文名版本一致。
+
 ## 功能
 
 - 有线 / 无线 CarPlay，有线 / 无线 CarLife，四连通
